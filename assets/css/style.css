@@ -1,0 +1,20 @@
+body{
+    background-color:lch(41.94% 66.9 1.89);
+    height: 100vh;
+    color: yellow;
+    font-size: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.developer span{
+    transition:all .3s linear ;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.developer span:hover{
+    transform: translateY(-10px) rotate(-10deg) scale(1.3);
+    color: rgb(22, 130, 0);
+}
